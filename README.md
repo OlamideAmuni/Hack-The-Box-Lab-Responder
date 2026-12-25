@@ -72,7 +72,6 @@ Screenshot 1 — Initial reconnaissance
 
 ![Nmap Scan](Screenshots/nmap-scan1.png)
 
-![Nmap Scan](Screenshots/Nmap-scan2.png)
 
 ---
 
