@@ -571,7 +571,7 @@ I successfully located and retrieved the required flags, completing the machine.
 
 Screenshot 12 — Flag retrieval
 
-[INSERT SCREENSHOT: Successful flag retrieval. Redact any sensitive information you do not want to publish.]
+![](Screenshots/captured-flag.png)
 
 ---
 
@@ -653,7 +653,7 @@ This was particularly interesting because it helped me understand the relationsh
 
 Another learning moment was understanding why port 5985 mattered.
 
-Initially, I did not know what WSMan represented. After researching the service, I understood that it was associated with Windows Remote Management and that Evil-WinRM could be used to establish a remote session.
+Initially, I did not know what WSMan represented. After researching and thorough look up, I understood that it was associated with Windows Remote Management and that Evil-WinRM could be used to establish a remote session from a linux environment.
 
 The biggest lesson from this machine was that penetration testing involves more than memorizing commands or knowing how to operate tools.
 
