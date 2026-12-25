@@ -365,7 +365,7 @@ Then I listed the files:
 
 ls -lah
 
-I located the file containing the captured SMB NTLMv2 response.
+I located the file containing the captured SMB NTLMv2 response and i copied it into another file for easy access.
 
 Why this matters
 
@@ -432,7 +432,7 @@ I returned to the original Nmap results and investigated port 5985.
 
 Screenshot 10 — John the Ripper result
 
-[INSERT SCREENSHOT: John showing successful password recovery. Redact the recovered password.]
+![](Screenshots/hash_crack.png)
 
 ---
 
@@ -483,6 +483,8 @@ Connection to the next step: Since WinRM was available and I had recovered crede
 Objective
 
 Use the recovered Administrator credentials to establish a remote PowerShell session.
+username: Administrator
+password: badminton
 
 Action
 
@@ -521,7 +523,7 @@ This confirmed that the recovered credentials were valid for remote authenticati
 
 Screenshot 11 — Successful Evil-WinRM session
 
-[INSERT SCREENSHOT: Evil-WinRM connection showing successful authentication]
+![](
 
 ---
 
