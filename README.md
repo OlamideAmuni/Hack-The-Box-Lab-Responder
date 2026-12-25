@@ -379,7 +379,7 @@ Connection to the next step: Once I located the captured authentication material
 
 Screenshot 9 — Captured hash file
 
-[INSERT SCREENSHOT: Responder logs directory showing the captured hash file]
+![](Screenshots/captured-hash-location.png)
 
 ---
 
