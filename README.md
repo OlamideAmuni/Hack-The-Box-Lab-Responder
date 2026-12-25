@@ -274,7 +274,7 @@ I kept the Responder terminal running while preparing to trigger the remote acce
 
 Screenshot 7 — Responder listening on tun0
 
-[INSERT SCREENSHOT: Responder running successfully]
+![](Screenshots/power-up-responder.png)
 
 ---
 
