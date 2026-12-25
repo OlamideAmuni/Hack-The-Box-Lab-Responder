@@ -174,7 +174,7 @@ Connection to the next step: After confirming local file inclusion, I proceeded 
 
 Screenshot 4 — Successful LFI test
 
-[INSERT SCREENSHOT: Browser displaying the contents of the Windows hosts file]
+![LFI Test](Screenshots/LFI-test.png)
 
 ---
 
