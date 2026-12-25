@@ -70,7 +70,7 @@ Connection to the next step: Since HTTP was available, I moved to the browser to
 
 Screenshot 1 — Initial reconnaissance
 
-[INSERT SCREENSHOT: Nmap output showing ports 80 and 5985]
+![Nmap Scan](Screenshots/nmap-scan1.png)
 
 ---
 
