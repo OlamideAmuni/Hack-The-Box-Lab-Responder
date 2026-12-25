@@ -106,13 +106,11 @@ I did not automatically assume that the parameter was vulnerable. Instead, I ide
 
 Connection to the next step: Having identified a parameter that appeared to control file loading, I decided to test whether I could make the application load a file from outside its intended directory.
 
-Screenshot 2 — Website overview
+Screenshot 2 — Identifying the page parameter
 
-[INSERT SCREENSHOT: Shopping website showing the language-selection feature]
+![Webpage Review](Screenshots/url-section.png)
 
-Screenshot 3 — Identifying the page parameter
 
-[INSERT SCREENSHOT: URL showing "page=French.html"]
 
 ---
 
