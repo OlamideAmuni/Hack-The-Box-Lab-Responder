@@ -231,7 +231,7 @@ Connection to the next step: Since the Windows server could be made to access a 
 
 Screenshot 5 — Remote path supplied through the page parameter
 
-[INSERT SCREENSHOT: Browser showing the modified URL with your Kali IP and test resource]
+![RFI Launch](Screenshots/RFI-launch.png)
 
 ---
 
