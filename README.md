@@ -345,7 +345,7 @@ Connection to the next step: Responder had captured the authentication material 
 
 Screenshot 8 — Successful NTLMv2 capture
 
-[INSERT SCREENSHOT: Responder output showing the client IP, Administrator username and NTLMv2-SSP capture]
+![Responder Event](Screenshots/responder-event.png)
 
 ---
 
