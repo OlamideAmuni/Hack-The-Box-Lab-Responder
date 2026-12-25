@@ -523,7 +523,7 @@ This confirmed that the recovered credentials were valid for remote authenticati
 
 Screenshot 11 — Successful Evil-WinRM session
 
-![](
+![](Screenshots/power-up-evil-winrm.png)
 
 ---
 
