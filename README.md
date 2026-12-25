@@ -71,6 +71,7 @@ Connection to the next step: Since HTTP was available, I moved to the browser to
 Screenshot 1 — Initial reconnaissance
 
 ![Nmap Scan](Screenshots/nmap-scan1.png)
+![Nmap Scan](Screenshots/nmap-scan3.png)
 
 
 ---
