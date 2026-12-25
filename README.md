@@ -604,6 +604,12 @@ The following diagram summarizes the two file inclusion tests and the subsequent
                                       |
                                       v
                                NTLMv2 Aut
+                                      |
+                                      v
+                                offline password cracking
+                                      |
+                                      v
+                              credential compromise and remote access using evil-winrm
 
 ## 14. Security Implications and Defensive Lessons
 
